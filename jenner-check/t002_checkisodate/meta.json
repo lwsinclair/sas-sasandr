@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_checkisodate",
+  "source_file": "CheckISODate.sas",
+  "source_blob_sha": "5373b38c32134733067a13f2681f003748885fd9",
+  "source_commit": "309e7f3ba268193cdfd9543898ffa829f5a78ea2",
+  "tier": "real_data",
+  "notes": "CheckISODate macro validates SDTM ISO8601 date formats using regex. Added mock SDTM dataset with valid and invalid date strings to exercise the validation logic."
+}

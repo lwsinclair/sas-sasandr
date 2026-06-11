@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-11T22:17:30.002243+00:00",
+  "_captured_run_id": "r_019eb8c2cb6a74e2984acaf36bdd13e3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "WARNING1: LB has 2 duplicates using keys usubjid lbtestcd visitnum lbseq",
+    "PROC PRINT completed: 2 observations printed",
+    "WARNING1: LB has 4 duplicates using keys usubjid lbtestcd visitnum"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_aecount",
+  "source_file": "macros/aecount.sas",
+  "source_blob_sha": "a2579434a3bfc4a555208182f5d7d1690013d67a",
+  "source_commit": "309e7f3ba268193cdfd9543898ffa829f5a78ea2",
+  "tier": "real_data",
+  "notes": "aecount macro counts adverse events by treatment group. Inline core logic from aecount.sas with 10-row mock AE dataset (USUBJID, TRT01PN, AEBODSYS, AEDECOD, AESEV) to exercise the PROC SORT+FREQ+BY pattern."
+}

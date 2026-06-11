@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-11T22:16:14.239956+00:00",
+  "_captured_run_id": "r_019eb8c1b05c7d829e305152c88af7ed",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Wrote ae_coded (9 rows, 5 columns)",
+    "Wrote ae_coded (9 rows, 5 columns)",
+    "Output dataset ae_count has 4 observations and 3 variables",
+    "PROC PRINT completed: 4 observations printed"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

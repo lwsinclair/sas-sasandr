@@ -1,0 +1,10 @@
+                                      AE counts by treatment group and body system                                      
+
+
+  Obs          AEBODSYS  TRT01PN  COUNT
+-----  ----------------  -------  -----
+    1  GASTROINTESTINAL        1      3
+    2  GASTROINTESTINAL        2      2
+    3  NERVOUS                 1      1
+    4  NERVOUS                 2      3
+

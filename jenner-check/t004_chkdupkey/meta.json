@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_chkdupkey",
+  "source_file": "keys.sas",
+  "source_blob_sha": "3a624c0b545947577b7d9cd9720d8dee6e35074e",
+  "source_commit": "309e7f3ba268193cdfd9543898ffa829f5a78ea2",
+  "tier": "real_data",
+  "notes": "Duplicate key checker from keys.sas/chkdupkey.sas. Substituted anadata libname + keys.csv with inline mock LB dataset and direct macro call. Exercises both no-duplicate and duplicate-found paths."
+}

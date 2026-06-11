@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_proc_fcmp_decn",
+  "source_file": "proc_fcmp.sas",
+  "source_blob_sha": "d4d4be52c2e9ad48130a1ea146af4525891045c7",
+  "source_commit": "309e7f3ba268193cdfd9543898ffa829f5a78ea2",
+  "tier": "real_data",
+  "notes": "PROC FCMP defines decN() function counting real decimal places. Added test DATA step with sample numeric strings to call and display results."
+}

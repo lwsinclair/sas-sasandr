@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-11T22:13:16.313684Z",
+  "_captured_run_id": "r_019eb8bee84872019e9aaf1015eca824",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Function decN stored to work.math.cmp",
+    "Wrote results (5 rows, 2 columns)",
+    "PROC PRINT completed: 5 observations printed"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

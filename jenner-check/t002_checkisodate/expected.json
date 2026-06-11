@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-11T22:14:02.214944+00:00",
+  "_captured_run_id": "r_019eb8bfa5b37a91888376e085b3c270",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Invalid SDTM ISO8601 DATE FOUND: adtc=2021-13-01",
+    "Invalid SDTM ISO8601 DATE FOUND: adtc=2021-00-01",
+    "PROC PRINT completed: 6 observations printed"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

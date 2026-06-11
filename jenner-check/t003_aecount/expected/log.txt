@@ -1,0 +1,33 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA ae_mock
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote ae_mock (10 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=ae_mock
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: 1 duplicate observations were deleted.
+NOTE: Read 10 rows from ae_mock.
+NOTE: Wrote ae_coded (9 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=ae_coded
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 9 rows from ae_coded.
+NOTE: Wrote ae_coded (9 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset ae_count has 4 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE changed to AE counts by treatment group and body system.
+NOTE: PROC PRINT data=ae_count
+
+NOTE: PROC PRINT completed: 4 observations printed, 3 variables
